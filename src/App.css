@@ -1,0 +1,29 @@
+@import './scss/main.scss';
+
+body{
+  margin: 0px;
+  padding: 0px;
+}
+
+h1,h2,h3,h4,h5,h6,p {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+*{
+  font-family: "Lato", sans-serif;
+}
+.container{
+  max-width: 1110px;
+  margin: 0 auto;
+}
+.container1{
+  max-width: 1110px;
+  margin: 0 auto;
+}
